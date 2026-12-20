@@ -1,4 +1,3 @@
-`timescale 1ns/1ps
 module async_fifo (
     input wire wr_clk,
     input wire rd_clk,
